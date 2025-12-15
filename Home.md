@@ -43,17 +43,13 @@ O Tac Writer está disponível em diferentes formatos de pacotes para atender su
 
 <div align="center">
 
-## ✍️ **Ready to Transform Your Writing?**
-
-*Start with Tac Writer today and experience the difference structured writing makes.*
-
-### [👉 Get Started with What is Tac Writer?](https://github.com/big-comm/comm-tac-writer/wiki/What-is-Tac-Writer)
+## ✍️ **Pronto para transformar sua escrita?**
 
 ---
 
 **Version:** 1.0  
 **Last Updated:** November 2025  
-**Developed by:** Big Community  
+**Developed by:** Narayan Silva, Tales Mendonça 
 **Technique by:** Narayan Silva
 
 *© 2024 Tac Writer - Making Academic Writing Accessible*
