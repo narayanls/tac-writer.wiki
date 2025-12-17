@@ -16,15 +16,15 @@ O Tac Writer está disponível em diferentes formatos de pacotes para atender su
 
 | Formato | Compatível Com | Status | Download |
 |---------|----------------|--------|----------|
-| **📦 .pkg** | Arch Linux e derivadas | ✅ Todas as funções funcionando | [Download Última Versão](https://github.com/big-comm/tac-writer/releases) |
-| **📦 AppImage** | Todas as distribuições Linux | ⚠️ Corretor ortográfico ainda não funcional | [Download Última Versão](https://github.com/big-comm/tac-writer/releases) |
+| **📦 .pkg.tar.zst** | Arch Linux e derivadas | ✅ Todas as funções funcionando | [Download Última Versão](https://github.com/narayanls/tac-writer/releases) |
+| **📦 .deb** | Debian, Ubuntu e derivadas | ✅ Todas as funções funcionando | [Download Última Versão](https://github.com/narayanls/tac-writer/releases) |
 
 ### 🔍 Escolha Seu Pacote:
 
-- **Usuários Arch Linux**: Baixe o arquivo `.pkg`, abra o terminal na pasta e instale com `sudo pacman -U nome-do-pacote` (Tac Writer será adicionado ao seu menu/inicializador, você pode abrir de lá)
-- **Outras distribuições**: Baixe o `.AppImage`, clique com botão direito e ative "abrir como executável", depois basta dar duplo clique (Tac Writer será adicionado ao seu menu/inicializador, você pode abrir de lá)
+- **Usuários Arch Linux**: Baixe o arquivo `.pkg.tar.zst`, abra o terminal na pasta e instale com `sudo pacman -U nome-do-pacote.pkg.tar.zst` (Tac Writer será adicionado ao seu menu/inicializador, você pode abrir de lá)
+- **Usuários Debian/Ubuntu e derivadas**: Baixe o arquivo `.deb` e instale com `sudo dpkg -i nome-do-pacote.deb` ou dê duplo clique no gerenciador de pacotes da sua distribuição (Tac Writer será adicionado ao seu menu/inicializador, você pode abrir de lá)
 
-> **⚠️ Nota Importante:** No formato AppImage, a função de correção ortográfica ainda não está funcional. Estamos trabalhando para corrigir isso em próximas versões. Para funcionalidade completa, usuários do Arch Linux devem usar o formato `.pkg`.
+> **✅ Nota:** Ambos os formatos possuem todas as funções completamente funcionais, incluindo correção ortográfica.
 
 ---
 
