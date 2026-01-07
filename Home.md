@@ -34,7 +34,7 @@ O Tac Writer está disponível em diferentes formatos de pacotes para atender su
 ## 🚀 Comece por Aqui
 | | |
 |---|---|
-| **Apenas começando?** | Leia [📚 O que é Tac Writer?](https://github.com/big-comm/tac-writer/wiki/O-que-%C3%A9-Tac-Writer%3F) para entender o básico |
+| **Apenas começando?** | Leia [📚 O que é Tac Writer?](https://github.com/narayanls/tac-writer/wiki/O-que-%C3%A9-Tac-Writer%3F) para entender o básico |
 | **Pronto para escrever?** | Vá para [📖 Como Usar](https://github.com/big-comm/tac-writer/wiki/Como-usar) para orientação passo a passo |
 | **Quer exemplos?** | Confira [💡 Organizando Parágrafos Estruturados](https://github.com/big-comm/tac-writer/wiki/Exemplos-Pr%C3%A1ticos) para exemplos reais |
 | **Conheça as funções adicionais** | Confira [🛠️ Funções Adicionais](https://github.com/big-comm/tac-writer/wiki/Fun%C3%A7%C3%B5es-Adicionais) para aproveitar todos os recursos |
