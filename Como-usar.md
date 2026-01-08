@@ -61,6 +61,47 @@ Use palavras-chave para indicar que você está concluindo a discussão (ex: "po
 
 ---
 
+## 🧮 Ensaio LaTeX
+
+**Use para:** Escrever documentos acadêmicos com fórmulas matemáticas, equações e símbolos científicos.
+
+O Ensaio LaTeX é um modo especializado voltado para a área de Exatas, permitindo que você utilize toda a potência da linguagem LaTeX para criar equações profissionais, fórmulas complexas e documentos científicos bem formatados.
+
+### 📝 Criando um Ensaio LaTeX
+
+Ao criar um novo Ensaio LaTeX, você tem acesso a todos os componentes padrão (Introdução, Argumento, Citação, Retomada Argumentativa e Conclusão) com a adição de um recurso poderoso:
+
+**🔬 Caixa de Diálogo "Equação LaTeX"** - Insira o código LaTeX desejado para gerar equações e fórmulas.
+
+Basta colocar o seu código LaTeX nesta caixa e o aplicativo entenderá que é LaTex automaticamente. Alguns exemplos:
+
+- `E = mc^2` (Equação de Einstein)
+- `\frac{\partial f}{\partial x} = 0` (Derivada parcial)
+- `\int_{0}^{\infty} e^{-x^2} dx = \frac{\sqrt{\pi}}{2}` (Integral definida)
+
+---
+
+### 💾 Exportando seu Projeto
+
+Ao finalizar seu Ensaio LaTeX, você pode exportar o projeto completo clicando no menu **"hambúrguer"** (☰) e selecionando a opção de exportar como arquivo **.tex**.
+
+> **📌 Nota Importante:**  
+> O Tac Writer **não compila** arquivos `.tex` — apenas os gera. Nosso objetivo é ajudá-lo a escrever melhor, não compilar. Você pode compilar o arquivo exportado em qualquer aplicação dedicada a LaTeX, como:
+> - **TeXstudio** - Editor LaTeX gratuito e completo
+> - **Overleaf** - Plataforma online colaborativa para LaTeX
+
+---
+
+### 🔗 Recursos Úteis para Aprender LaTeX
+
+Aqui estão links recomendados para aprender os principais comandos e sintaxe LaTeX:
+
+- [PCC - LaTeX Guide](https://www.pcc.edu/instructional-support/accessibility/mathscience/latex/) - Guia completo de LaTeX em inglês
+- [Overleaf - Aprender LaTeX](https://pt.overleaf.com/learn/latex/Commands) - Documentação interativa e em português
+- [Wikipedia - Guia de Edição de Fórmulas TeX](https://pt.wikipedia.org/wiki/Ajuda:Guia_de_edi%C3%A7%C3%A3o/F%C3%B3rmulas_TeX) - Referência rápida de comandos TeX
+
+---
+
 ## 💡 Dicas Profissionais
 
 ```
@@ -81,6 +122,7 @@ componente para outro para manter fluxo e coerência.
 
 Pronto para organizar sua escrita? Comece por:
 
+1. **Área de atuação** - Usará LaTex ou apenas texto e imagem?
 1. **Identificando seu tema principal** - Sobre o que seu parágrafo discutirá?
 2. **Escolhendo os componentes certos** - Ideia simples ou argumento complexo?
 3. **Seguindo a estrutura** - Introdução → Argumento(s) → Conclusão
