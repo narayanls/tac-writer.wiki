@@ -96,7 +96,7 @@ Ao finalizar seu Ensaio LaTeX, você pode exportar o projeto completo clicando n
 
 Aqui estão links recomendados para aprender os principais comandos e sintaxe LaTeX:
 
-- [PCC - LaTeX Guide](https://www.pcc.edu/instructional-support/accessibility/mathscience/latex/) - Guia completo de LaTeX em inglês
+- [Portalnd CC - LaTeX Guide](https://www.pcc.edu/instructional-support/accessibility/mathscience/latex/) - Guia completo de LaTeX em inglês
 - [Overleaf - Aprender LaTeX](https://pt.overleaf.com/learn/latex/Commands) - Documentação interativa e em português
 - [Wikipedia - Guia de Edição de Fórmulas TeX](https://pt.wikipedia.org/wiki/Ajuda:Guia_de_edi%C3%A7%C3%A3o/F%C3%B3rmulas_TeX) - Referência rápida de comandos TeX
 
