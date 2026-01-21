@@ -108,7 +108,7 @@ Com certeza! Segue o texto formatado para a Wiki, mantendo exatamente o mesmo es
 
 ## 💻 Ensaio T.I.
 
-**Use para:** Escrever documentação técnica, tutoriais, relatórios de programação ou trabalhos acadêmicos que exigem a inserção de trechos de código-fonte.
+**Use para:** Escrever documentação técnica ou trabalhos acadêmicos que exigem a inserção de trechos de código-fonte.
 
 O Ensaio T.I. é um modo especializado voltado para a área de Tecnologia e Computação, permitindo que você alterne fluidamente entre a escrita acadêmica narrativa e a apresentação de blocos de código de programação formatados de maneira distinta.
 
