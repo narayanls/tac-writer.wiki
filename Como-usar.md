@@ -130,7 +130,7 @@ Ao adicionar um Bloco de Código, o editor muda automaticamente para uma fonte m
 O Ensaio T.I. possui as opções de exportação mais versáteis do aplicativo. Ao clicar no menu **"hambúrguer"** (☰), você pode escolher:
 
 1.  **Markdown (.md):** Padrão da indústria para documentação (GitHub, GitLab). O código é exportado formatado entre crases triplas (` ``` `).
-2.  **OpenDocument (.odt):** Para abrir no LibreOffice ou Word. O código é exportado com um estilo visual próprio (`CodeBlock`), mantendo a fonte monoespaçada e o fundo cinza para se destacar do texto comum.
+2.  **OpenDocument (.odt):** Para abrir no LibreOffice ou Qualquer outra suíte office. O código é exportado com um estilo visual próprio (`CodeBlock`), mantendo a fonte monoespaçada e o fundo cinza para se destacar do texto comum.
 3.  **LaTeX (.tex):** O código é encapsulado automaticamente no ambiente `lstlisting` (usando o pacote `listings`), garantindo uma renderização profissional em documentos PDF gerados posteriormente.
 
 > **📌 Nota Importante:**  
