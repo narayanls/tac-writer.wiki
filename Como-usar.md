@@ -86,7 +86,7 @@ Basta colocar o seu código LaTeX nesta caixa e o aplicativo entenderá que é L
 Ao finalizar seu Ensaio LaTeX, você pode exportar o projeto completo clicando no menu **"hambúrguer"** (☰) e selecionando a opção de exportar como arquivo **.tex**.
 
 > **📌 Nota Importante:**  
-> O Tac Writer **não compila** arquivos `.tex` — apenas os gera. Nosso objetivo é ajudá-lo a escrever melhor, não compilar. Você pode compilar o arquivo exportado em qualquer aplicação dedicada a LaTeX, como:
+> O Tac Writer **não compila** arquivos `.tex` — apenas os gera. Nosso objetivo é ajudá-lo a escrever melhor. Você pode compilar o arquivo exportado em qualquer aplicação dedicada a LaTeX, como:
 > - **TeXstudio** - Editor LaTeX gratuito e completo
 > - **Overleaf** - Plataforma online colaborativa para LaTeX
 
@@ -102,6 +102,41 @@ Aqui estão links recomendados para aprender os principais comandos e sintaxe La
 
 ---
 
+Com certeza! Segue o texto formatado para a Wiki, mantendo exatamente o mesmo estilo visual, emojis e estrutura lógica da seção do Ensaio LaTeX, mas adaptado para as funcionalidades que acabamos de implementar.
+
+---
+
+## 💻 Ensaio T.I.
+
+**Use para:** Escrever documentação técnica, tutoriais, relatórios de programação ou trabalhos acadêmicos que exigem a inserção de trechos de código-fonte.
+
+O Ensaio T.I. é um modo especializado voltado para a área de Tecnologia e Computação, permitindo que você alterne fluidamente entre a escrita acadêmica narrativa e a apresentação de blocos de código de programação formatados de maneira distinta.
+
+### 📝 Criando um Ensaio T.I.
+
+Ao criar um novo Ensaio T.I., você tem acesso a todos os componentes padrão (Introdução, Argumento, Citação, Retomada Argumentativa e Conclusão) com a adição de um componente essencial:
+
+**⌨️ Caixa de Diálogo "Bloco de Código"** - Uma área dedicada para digitar seus algoritmos e scripts.
+
+Ao adicionar um Bloco de Código, o editor muda automaticamente para uma fonte monoespaçada (estilo máquina de escrever), adiciona um fundo destacado e **desativa o corretor ortográfico** naquele trecho, evitando que o editor marque variáveis e funções como erros de português. Você pode inserir qualquer linguagem, por exemplo:
+
+- `print("Olá Mundo")` (Python)
+- `sudo apt update && sudo apt upgrade` (Comandos de Terminal/Bash)
+- `SELECT * FROM clientes WHERE id = 1;` (Consultas SQL)
+
+---
+### 💾 Exportando seu Projeto
+
+O Ensaio T.I. possui as opções de exportação mais versáteis do aplicativo. Ao clicar no menu **"hambúrguer"** (☰), você pode escolher:
+
+1.  **Markdown (.md):** Padrão da indústria para documentação (GitHub, GitLab). O código é exportado formatado entre crases triplas (` ``` `).
+2.  **OpenDocument (.odt):** Para abrir no LibreOffice ou Word. O código é exportado com um estilo visual próprio (`CodeBlock`), mantendo a fonte monoespaçada e o fundo cinza para se destacar do texto comum.
+3.  **LaTeX (.tex):** O código é encapsulado automaticamente no ambiente `lstlisting` (usando o pacote `listings`), garantindo uma renderização profissional em documentos PDF gerados posteriormente.
+
+> **📌 Nota Importante:**  
+> O Tac Writer é um assistente de escrita, **não uma IDE**. Ele **não executa nem compila** o código inserido nos blocos. O objetivo é a formatação e estruturação do texto explicativo ao redor do código. Para testar se seus scripts funcionam, recomenda-se usar ferramenta dedicada como:
+> - **VS Code/Code-OSS** - Para desenvolvimento geral.
+
 ## 💡 Dicas Profissionais
 
 ```
@@ -112,8 +147,7 @@ se ficar mais fácil reler ou encontrar uma parte específica.
 
 ```
 🎓 Dica Acadêmica
-Sempre use palavras de transição ao se mover de um 
-componente para outro para manter fluxo e coerência.
+Prefira utilizar palavras de transição ao iniciar uma Retomada Argumentativa ou Conclusão, assim mantendo o fluxo e coerência.
 ```
 
 ---
@@ -122,7 +156,7 @@ componente para outro para manter fluxo e coerência.
 
 Pronto para organizar sua escrita? Comece por:
 
-1. **Área de atuação** - Usará LaTex ou apenas texto e imagem?
+1. **Área de atuação** - Usará LaTex, Código ou apenas texto e imagem?
 1. **Identificando seu tema principal** - Sobre o que seu parágrafo discutirá?
 2. **Escolhendo os componentes certos** - Ideia simples ou argumento complexo?
 3. **Seguindo a estrutura** - Introdução → Argumento(s) → Conclusão
