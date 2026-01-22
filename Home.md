@@ -52,8 +52,8 @@ O Tac Writer está disponível em diferentes formatos de pacotes para atender su
 
 ---
 
-**Version:** 1.0  
-**Last Updated:** November 2025  
+**Version:** 1.2.5  
+**Last Updated:** Janeiro 2026  
 **Developed by:** Narayan Silva, Tales Mendonça 
 **Technique by:** Narayan Silva
 
