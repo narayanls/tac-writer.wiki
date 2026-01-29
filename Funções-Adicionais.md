@@ -165,8 +165,9 @@ Antes de usar o Assistente de IA, configure a API nas Preferências do Tac Write
 
 
 ##
-### Copie e cole o modelo e a chave de API nos seus respectivos campos.
-<img width="490" height="411" alt="Captura de tela de 2025-11-24 12-55-37" src="https://github.com/user-attachments/assets/b56bf511-6534-44fb-b034-51083900c2a6" />
+### Copie e cole o modelo e a chave de API nos seus respectivos campos e salve as configurações.
+<img width="550" height="450" alt="ai-config" src="https://github.com/user-attachments/assets/80baaede-a57d-4a84-9b03-77907dbb90e6" />
+
 
 
 
@@ -175,11 +176,13 @@ Antes de usar o Assistente de IA, configure a API nas Preferências do Tac Write
 ### 🤖 Como Usar o Assistente?
 
 1. Após configurar a API, clique no ícone do Assistente de IA.  
-<img width="281" height="128" alt="tac-3" src="https://github.com/user-attachments/assets/23b60cfd-ba6b-47ae-bf81-2938a4348795" />
+<img width="516" height="168" alt="ai-button" src="https://github.com/user-attachments/assets/28bf5599-a8a6-46fe-9f58-ee958d913fdd" />
+
 
 
 2. Faça upload do seu arquivo PDF (observe o limite de caracteres da API escolhida).
-<img width="487" height="390" alt="Captura de tela de 2025-11-24 12-58-18" src="https://github.com/user-attachments/assets/d07c3a36-7b8c-419e-a789-573452397194" />
+<img width="450" height="368" alt="add-pdf" src="https://github.com/user-attachments/assets/3efb9d0f-ba9d-4ce9-aab0-591c0dc77d85" />
+
 
 3. Aguarde a análise automática.  
    - Se houver qualquer erro, uma mensagem informativa aparecerá.  
