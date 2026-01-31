@@ -33,7 +33,7 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 <td bgcolor="#FFF9C4"><strong>📖 Citação</strong></td>
 </tr>
 <tr>
-<td>Tornar o Linux GPL foi definitivamente a melhor coisa que eu já fiz. Isso tornou o código melhor, pois me permitiu usar o código de outras pessoas, e também incentivou a comunidade, pois fez com que outros desenvolvedores sentissem que poderiam contribuir efetivamente para o projeto sem o receio de serem exploradas comercialmente ou de verem seu trabalho fechado por terceiros. (1997)</td>
+<td>Tornar o Linux GPL foi definitivamente a melhor coisa que eu já fiz. Isso tornou o código melhor, pois me permitiu usar o código de outras pessoas, e também incentivou a comunidade, pois fez com que outros desenvolvedores sentissem que poderiam contribuir efetivamente para o projeto sem o receio de serem exploradas comercialmente ou de verem seu trabalho fechado por terceiros. (Torvalds, 1997)</td>
 </tr>
 </table>
 
