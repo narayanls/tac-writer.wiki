@@ -51,7 +51,7 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 <td bgcolor="#F3E5F5"><strong>✅ Conclusão</strong></td>
 </tr>
 <tr>
-<td>Foi, então, por causa deste projeto, que o BigLinux expandiu seu alcance, atingiu mais usuários e os engajou a participar ativamente na criação do sistema que está sempre buscando melhoria.</td>
+<td>Foi, então, mediante este projeto, que o BigLinux expandiu seu alcance, atingiu mais usuários e os engajou a participar ativamente na criação do sistema que está sempre buscando melhorias.</td>
 </tr>
 </table>
 
