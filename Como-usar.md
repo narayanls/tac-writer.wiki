@@ -32,7 +32,7 @@ Neste campo você deve dizer em poucas palavras sobre o que trata este parágraf
 
 Para que não se torne cansativo para o leitor, cada parágrafo deve conter **1 a 2 campos de Argumento**. É aqui que você expande suas ideias e fornece raciocínio.
 
-> **💡 Dica:** Para citações indiretas, sempre use a caixa Argumento.
+> **💡 Dica:** Para citações indiretas, sempre use a caixa Argumento. Citações indiretas também devem conter ao final delas Autor/Ano/Página entre parênteses.
 
 ---
 
@@ -40,6 +40,7 @@ Para que não se torne cansativo para o leitor, cada parágrafo deve conter **1 
 **Use para:** Citações diretas com 4 linhas ou mais
 
 Para citações diretas de até três linhas, não há necessidade de formatação especial; neste caso, faça a citação dentro de Argumento.
+Todas as citações devem conter no final delas Autor/Ano/Página entre parênteses.
 
 ---
 
