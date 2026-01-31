@@ -66,7 +66,7 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 <td bgcolor="#E3F2FD"><strong>🎯 Introdução</strong></td>
 </tr>
 <tr>
-<td>Lacan prossegue falando sobre os dois narcisismos, estabelecendo que há um narcisismo que se relaciona com a imagem corporal e que dá unidade ao sujeito, forma seu Umwelt [ambiente] (1953, p. 131).</td>
+<td>Lacan prossegue discorrendo sobre os dois narcisismos, estabelecendo que há um narcisismo que se relaciona com a imagem corporal e que dá unidade ao sujeito, forma seu Umwelt [ambiente] (1953, p. 131).</td>
 </tr>
 </table>
 
