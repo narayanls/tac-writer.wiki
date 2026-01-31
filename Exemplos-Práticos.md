@@ -84,7 +84,7 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 <td bgcolor="#E8F5E9"><strong>💡 Argumento</strong></td>
 </tr>
 <tr>
-<td>Para falar dessa relação com o outro no segundo narcisismo, retoma-se outro termo de Freud, Ich-Ideal (eu ideal), que é posicionado como aquilo que "permite ao homem situar exatamente o que em seu ser tem a relação imaginária libidinal fundamental com o mundo em geral, ou seja, permite-lhe 'ver' em seu lugar, estruturar, baseado nesse lugar, em seu mundo, o que é propriamente seu ser" (1953, p. 132). Ele também acrescenta que o sujeito vê seu ser nessa reflexão na relação com o outro, em relação ao Ich-Ideal.</td>
+<td>Para falar dessa relação com o outro no segundo narcisismo, retoma-se outro termo de Freud, Ich-Ideal (Eu ideal), que é posicionado como aquilo que "permite ao homem situar exatamente o que em seu ser tem a relação imaginária libidinal fundamental com o mundo em geral, ou seja, permite-lhe 'ver' em seu lugar, estruturar, baseado nesse lugar, em seu mundo, o que é propriamente seu ser" (1953, p. 132). Ele também acrescenta que o sujeito vê seu ser nessa reflexão na relação com o outro, em relação ao Ich-Ideal.</td>
 </tr>
 </table>
 
