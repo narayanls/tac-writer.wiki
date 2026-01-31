@@ -104,7 +104,7 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 <td bgcolor="#E8F5E9"><strong>💡 Argumento</strong></td>
 </tr>
 <tr>
-<td>O Ideal do Eu articula, como vimos, o Imaginário e o Real, enquanto o Eu Ideal, Lacan localiza na relação com o outro, naquilo em que seu "ser" é formado para o mundo a partir deste outro. Ele diz que "é a relação simbólica que define a posição do sujeito como vidente [aquele que vê]. É a palavra, a função simbólica que pode(...) definir o maior ou menor grau de perfeição, de completude, de aproximação do imaginário" (1953, p.160).</td>
+<td>O Ideal do Eu articula, como vimos, o Imaginário e o Real, enquanto o Eu Ideal, Lacan localiza na relação com o outro, naquilo em que seu "ser" é formado para o mundo a partir deste outro. Ele diz que "é a relação simbólica que define a posição do sujeito como vidente [aquele que vê]. É a palavra, a função simbólica que pode(...) definir o maior ou menor grau de perfeição, de completude, de aproximação do imaginário" (Lacan, 1953, p.160).</td>
 </tr>
 </table>
 
