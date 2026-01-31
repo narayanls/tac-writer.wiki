@@ -75,7 +75,7 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 <td bgcolor="#E8F5E9"><strong>💡 Argumento</strong></td>
 </tr>
 <tr>
-<td>É a organização imaginária da imagem que se produz do espelho côncavo, sua inserção no mundo simultaneamente com os objetos reais. Freud já havia chamado isso de Ideal-Ich (ideal do eu). E haveria, então, um outro narcisismo para além da reflexão, que trata da relação com o outro.</td>
+<td>É a organização imaginária da imagem que se produz do espelho côncavo, sua inserção no mundo simultaneamente com os objetos reais. Freud já havia chamado isso de Ideal-Ich (ideal do Eu). E haveria, então, um outro narcisismo para além da reflexão, que trata da relação com o outro.</td>
 </tr>
 </table>
 
