@@ -42,7 +42,7 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 <td bgcolor="#E8F5E9"><strong>💡 Argumento</strong></td>
 </tr>
 <tr>
-<td>A tentativa de conciliar o desejo da comunidade com os diferenciais que o BigLinux já apresentava foi o que impulsionou o projeto Big Community. Nele, a comunidade se reúne (não sem ajuda dos devs) para criar outras ISOs com outras interfaces. Atualmente, existem três: Big Gnome, Big XFCE e Big Cinnamon.</td>
+<td>A tentativa de conciliar o desejo da comunidade com os diferenciais que o BigLinux já apresentava foi o que impulsionou o projeto Big Community. Nele, a comunidade se reúne (não sem ajuda dos devs) para criar outras ISOs com diferentes interfaces. Atualmente, existem três: Big Gnome, Big XFCE e Big Cinnamon.</td>
 </tr>
 </table>
 
