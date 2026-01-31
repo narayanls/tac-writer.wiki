@@ -187,6 +187,26 @@ Antes de usar o Assistente de IA, configure a API nas Preferências do Tac Write
 3. Aguarde a análise automática.  
    - Se houver qualquer erro, uma mensagem informativa aparecerá.  
 
+---
+
+## ☁️ Integração com Dropbox
+
+Você pode conectar o **Tac Writer** à sua conta do Dropbox para salvar seu progresso na nuvem automaticamente.
+
+**Passo a passo:**
+
+1. Clique no ícone de **Nuvem** na barra de ferramentas superior;
+2. Faça login no Dropbox através do link fornecido e insira o código de autorização;
+3. Use os botões **Sincronizar** ou **Desconectar** para gerenciar sua conta.
+
+<div align="left">
+  <img width="268" alt="Passo 1" src="https://github.com/user-attachments/assets/351414fc-d1e0-41a6-a53e-4b6ce574a539" />
+  <br><br>
+  <img width="322" alt="Passo 2" src="https://github.com/user-attachments/assets/7af4f51a-75f2-461c-b365-00e3932de1aa" />
+  <br><br>
+  <img width="303" alt="Passo 3" src="https://github.com/user-attachments/assets/4ff56c41-7778-4dde-99a4-63817f87a0b5" />
+</div>
+
 
 ---
 
