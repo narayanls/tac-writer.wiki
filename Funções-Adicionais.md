@@ -79,6 +79,38 @@ A educação é um direito fundamental do cidadão¹.
 1: Segundo o artigo 205 da Constituição Brasileira, a educação é direito de todos e dever do Estado e da família.
 ```
 
+---
+
+## 📌 Catálogo de Referências
+
+**Quando usar:** Para organizar e cadastrar os autores e anos de publicação das obras que você pretende citar ao longo da sua escrita.
+_**O Catálogo é individual para cada projeto, isto significa que você pode ter vários projetos diferentes, cada um com seus autores catalogados separadamente (o botão só fica disponível para clique quando um projeto é aberto).**_
+
+- O catálogo serve para preparar suas fontes antes de escrever. Para acessá-lo, clique no botão "Referências para Citação" e adicione quantos autores forem necessários.
+<div align="left">
+<img width="288" height="81" alt="add-catalog" src="https://github.com/user-attachments/assets/786550a3-0f0b-4910-87ee-0144535371b2" />
+</div>
+<div align="left">
+<img width="450" height="350" alt="add-author" src="https://github.com/user-attachments/assets/4f56a7ae-fea3-44de-89e5-58c8428dc3c2" />
+</div>
+
+
+- Durante a redação do projeto, ao fazer uma citação direta ou indireta (tendo 4 linhas ou não), utilize o botão "Inserir Citação do Catálogo". Basta selecionar o autor cadastrado e informar o número da página (se houver) para que a formatação seja inserida automaticamente.
+<div align="left">
+<img width="288" height="81" alt="add-reference" src="https://github.com/user-attachments/assets/ec330237-4d52-44fe-8e88-0b3d38375a72" />
+</div>
+<div align="left">
+<img width="338" height="256" alt="add-reference-2" src="https://github.com/user-attachments/assets/0c8fe084-ddb7-48bc-99b4-6a5548d75392" />
+</div>
+
+
+**Exemplo de resultado:**
+
+```
+A tecnologia transformou a maneira como interagimos com o mundo (SILVA, 2024, p. 15).
+```
+
+
 ## 🔍 Busca por Palavras
 
 **Quando usar:** Para procurar termos ou palavras específicas em todo o seu projeto.
