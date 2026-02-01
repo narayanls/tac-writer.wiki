@@ -81,7 +81,7 @@ A educação é um direito fundamental do cidadão¹.
 
 ---
 
-## 📌 Catálogo de Referências
+## ❝ Catálogo de Referências
 
 **Quando usar:** Para organizar e cadastrar os autores e anos de publicação das obras que você pretende citar ao longo da sua escrita.
 _**O Catálogo é individual para cada projeto, isto significa que você pode ter vários projetos diferentes, cada um com seus autores catalogados separadamente (o botão só fica disponível para clique quando um projeto é aberto).**_
