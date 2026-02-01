@@ -152,6 +152,12 @@ se ficar mais fácil reler ou encontrar uma parte específica.
 Prefira utilizar palavras de transição ao iniciar uma Retomada Argumentativa ou Conclusão, assim mantendo o fluxo e coerência.
 ```
 
+
+```
+💾 Dica de Exportação
+O formato PDF não lida diretamente com notas de rodapé, lidando apenas quando um texto é convertido para PDF. Por conta disto, recomenda-se exportar ODT sempre que seu texto usar notas de rodapé.
+```
+
 ---
 
 ## 🚀 Começando
