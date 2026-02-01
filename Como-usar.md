@@ -41,6 +41,7 @@ Para que não se torne cansativo para o leitor, cada parágrafo deve conter **1 
 
 Para citações diretas de até três linhas, não há necessidade de formatação especial; neste caso, faça a citação dentro de Argumento.
 Todas as citações devem conter no final delas Autor/Ano/Página entre parênteses.
+Criamos um catálogo de referências para citação, isso pode ser conferido em [Funções Adicionais](https://github.com/narayanls/tac-writer/wiki/Fun%C3%A7%C3%B5es-Adicionais).
 
 ---
 
