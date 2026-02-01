@@ -91,7 +91,7 @@ _**O Catálogo é individual para cada projeto, isto significa que você pode te
 <img width="288" height="81" alt="add-catalog" src="https://github.com/user-attachments/assets/786550a3-0f0b-4910-87ee-0144535371b2" />
 </div>
 <div align="left">
-<img width="450" height="350" alt="add-author" src="https://github.com/user-attachments/assets/4f56a7ae-fea3-44de-89e5-58c8428dc3c2" />
+<img width="450" height="380" alt="add-author" src="https://github.com/user-attachments/assets/4f56a7ae-fea3-44de-89e5-58c8428dc3c2" />
 </div>
 
 
