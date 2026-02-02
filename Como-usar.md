@@ -139,6 +139,23 @@ O Ensaio T.I. possui as opções de exportação mais versáteis do aplicativo. 
 > O Tac Writer é um assistente de escrita, **não uma IDE**. Ele **não executa nem compila** o código inserido nos blocos. O objetivo é a formatação e estruturação do texto explicativo ao redor do código. Para testar se seus scripts funcionam, recomenda-se usar ferramenta dedicada como:
 > - **VS Code/Code-OSS** - Para desenvolvimento geral.
 
+## ✊ Arrastar e Mover
+
+Tenha controle total sobre o seu espaço de trabalho. No **Tac Writer**, as caixas de diálogo não são estáticas; você tem a liberdade de organizá-las exatamente onde desejar.
+
+**Como funciona:**
+
+1. **Clique e segure** no botão de grid de uma caixa de diálogo;
+<img width="198" height="112" alt="Captura de tela de 2026-02-02 09-05-52" src="https://github.com/user-attachments/assets/240f351b-d7e2-4951-b2bc-40cb92510c04" />
+
+2. **Arraste** o elemento para a posição que melhor se adapta ao seu fluxo;
+3. **Solte** para fixar o card no novo local.
+
+<div align="left">
+<img width="802" height="457" alt="Captura de tela de 2026-02-02 09-02-02" src="https://github.com/user-attachments/assets/97cbf518-25bf-4163-8acd-b15bbf7d85c1" />
+
+</div>
+
 ## 💡 Dicas Profissionais
 
 ```
