@@ -55,6 +55,20 @@ Título 2: Redes sociais e educação
 - Ajudam a dar exemplos visuais, contextualizam dados e ampliam a argumentação.
 - Ideal para artigos, materiais didáticos e práticas acadêmicas.
 
+No Tac Writer você pode inserir imagens nos formatos jpg, jpeg, png e webp.
+
+Para inserir uma imagem clique no botão Inserir Imagem
+<div align="left">
+<img width="272" height="124" alt="Captura de tela de 2026-02-02 18-15-44" src="https://github.com/user-attachments/assets/6ea83efb-51da-4718-81e7-240494e19ec2" />
+</div>
+
+Em seguida, você poderá selecionar uma imagem local. Você pode escolher seu posicionamento e tamanho, bem como adicionar legenda. Por fim, escolha onde deseja inserir (antes ou depois de outra caixa de diálogo).
+<div align="left">
+<img width="506" height="520" alt="Captura de tela de 2026-02-02 18-17-53" src="https://github.com/user-attachments/assets/6e64b997-7a88-49e9-8147-dd1e8260935a" />
+<div/>
+
+
+
 **Exemplo de uso:**
 
 ```
