@@ -24,7 +24,7 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 <td bgcolor="#E3F2FD"><strong>🎯 Introdução</strong></td>
 </tr>
 <tr>
-<td>A decisão estratégica de adotar uma licença de software livre não foi apenas um detalhe burocrático, mas o alicerce fundamental que garantiu a sobrevivência, a segurança jurídica e a expansão exponencial do kernel Linux ao longo das últimas décadas..</td>
+<td>A decisão estratégica de adotar uma licença de software livre foi o alicerce fundamental que garantiu a sobrevivência, a segurança jurídica e a expansão exponencial do kernel Linux ao longo das últimas décadas..</td>
 </tr>
 </table>
 
