@@ -59,7 +59,12 @@ Este componente é essencial quando você não possui uma Conclusão ainda, mas 
 **Use para:** Finalizar uma ideia
 
 Use palavras-chave para indicar que você está concluindo a discussão (ex: "portanto", "assim", "em conclusão").
+---
 
+## 📤 Exportação
+No Tac Writer cada modelo de projeto possui formatos de exportações diferentes. Por exemplo, no modelo **Ensaio Tex**, é possível exportar no formato `.tex`.
+
+As exportações em `.odt` e `.pdf` usam normas gerais da **ABNT**.
 
 ---
 
