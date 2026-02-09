@@ -6,18 +6,18 @@ Escreva melhor, de forma organizada e sem cansaço! Tac Writer combina duas meto
 
 Tac Writer é uma ferramenta inovadora que integra duas metodologias:
 
-- **Técnica TAC** (Técnica da Argumentação Continuada) - desenvolvida por Narayan Silva
+- **Técnica TAC** (Técnica da Argumentação Contínua) - desenvolvida por Narayan Silva
 - **Método Pomodoro** - técnica clássica de gestão de tempo
 
 Juntas, essas duas abordagens garantem uma escrita mais organizada, produtiva e menos cansativa.
 
 ---
 
-## 🧠 A Técnica TAC: Estrutura Inteligente
+## 🧠 A Técnica de Argumentação Contínua: Estrutura Inteligente
 
 ### O que é a Técnica TAC?
 
-A **Técnica TAC** (Argumentação Continuada) auxilia o escritor a **desenvolver uma ideia ou explicar um conceito de maneira organizada**, separando o parágrafo em diferentes etapas bem definidas.
+A **TAC** auxilia o escritor a **desenvolver uma ideia ou explicar um conceito de maneira organizada**, separando o parágrafo em diferentes etapas bem definidas.
 
 ### Os 5 Pilares da Técnica TAC
 
