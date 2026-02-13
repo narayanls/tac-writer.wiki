@@ -161,6 +161,24 @@ Tenha controle total sobre o seu espaço de trabalho. No **Tac Writer**, as caix
 
 </div>
 
+
+## 🖥️ Ajustes de Interface
+
+Adapte o ambiente de escrita ao seu estilo. O **Tac Writer** permite personalizar a exibição dos elementos para que você tenha exatamente a área de visualização que precisa, garantindo maior foco e conforto.
+
+**Como funciona:**
+
+1. **Gerencie a Lista de Projetos:** Você tem a liberdade de **ocultar** ou **redimensionar** a barra lateral para ganhar mais espaço de trabalho;
+<img width="266" height="94" alt="show-hide" src="https://github.com/user-attachments/assets/efe42ee5-0892-4e61-ab15-13636509fe98" />
+
+2. **Modo Foco:** Para uma imersão completa, pressione a tecla de atalho **F11** e ative o modo **Tela Cheia**.
+<div align="left">
+<img width="890" height="500" alt="exemplo-fullscreen" src="https://github.com/user-attachments/assets/75cbbfd2-43ea-46d5-8963-1b824f91c562" />
+
+</div>
+
+***
+
 ## 💡 Dicas Profissionais
 
 ```
