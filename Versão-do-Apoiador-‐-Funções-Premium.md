@@ -1,6 +1,14 @@
-## 📊 Metas e Estatísticas Avançadas
+## 📊 Metas e Estatísticas Avançadas (por Projeto)
 
-A Versão do Apoiador traz ferramentas essenciais para quem deseja acompanhar o próprio progresso de perto, criar disciplina e manter a motivação durante o processo de escrita. Esta funcionalidade é dividida em duas abas principais:
+A Versão do Apoiador traz ferramentas essenciais para quem deseja acompanhar o próprio progresso de perto, criar disciplina e manter a motivação durante o processo de escrita. Clique neste ícone para usar:
+<div align="left">
+<img width="282" height="88" alt="ícone-metas" src="https://github.com/user-attachments/assets/918e5db2-f701-435c-914b-3087016e92e6" />
+</div>
+
+***
+
+
+Esta funcionalidade é dividida em duas abas principais:
 
 ### Estatísticas
 
@@ -13,7 +21,7 @@ Na aba de Estatísticas, você tem um raio-X completo do seu projeto e do seu ri
 
 
 
-### Metas de Escrita (Por Projeto)
+### Metas de Escrita
 
 Precisa de um empurrãozinho para terminar um capítulo ou cumprir um prazo? O sistema de Metas permite que você defina objetivos claros para o seu projeto.
 
