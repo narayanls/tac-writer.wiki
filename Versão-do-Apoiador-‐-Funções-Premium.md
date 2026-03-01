@@ -104,7 +104,9 @@ Após preencher suas respostas, basta clicar no botão **Gerar Mapa Mental**. O 
 
 Para enriquecer seu texto com dados visuais e informações estruturadas, a Versão do Apoiador traz ferramentas nativas e intuitivas para a geração de gráficos e tabelas diretamente no seu projeto, sem precisar depender de aplicativos externos.
 Para usá-los para clicar no ícone correspondente:
+<div align="left">
 <img width="352" height="181" alt="Captura de tela de 2026-03-01 17-10-56" src="https://github.com/user-attachments/assets/3e2566c0-599e-474b-9b3b-0e70ccc51411" />
+</div>
 
 
 ### Inserir Gráfico
