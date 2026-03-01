@@ -1,3 +1,38 @@
+## 💖 Versão do Apoiador: Como Desbloquear os Recursos Premium
+
+O Tac Writer é desenvolvido com muita dedicação, e a sua colaboração é fundamental para manter o projeto vivo e em constante evolução! 
+
+Ao fazer um apoio único a partir de **R$ 20,00** em nossa campanha no Catarse, você não apenas ajuda a sustentar o desenvolvimento do aplicativo, mas também desbloqueia instantaneamente a **Versão do Apoiador**, ganhando acesso a todos os recursos adicionais listados abaixo.
+
+**[👉 Clique aqui para apoiar o Tac Writer no Catarse](https://www.catarse.me/apoiador_do_tac_writer_3988?ref=user_contributed)**
+
+Abra por aqui:
+<div align="left">
+<img width="316" height="103" alt="Captura de tela de 2026-03-01 17-35-34" src="https://github.com/user-attachments/assets/c15c4e5e-4f0d-4f09-9063-5fc21042e882" />
+</div>
+Ou aqui:
+<div align="left">
+<img width="229" height="328" alt="Captura de tela de 2026-03-01 17-36-09" src="https://github.com/user-attachments/assets/e173c6a4-08c2-4be8-b35d-75b99d38ee4a" />
+</div>
+
+
+### Como ativar seus recursos
+
+Após realizar a sua contribuição no Catarse, a ativação no aplicativo é muito simples e rápida:
+
+1. Você receberá um e-mail (o mesmo cadastrado no Catarse) contendo o seu código exclusivo.
+2. No TAC Writer, abra a janela da **Versão do Apoiador**.
+3. Role até a seção **"Já é um apoiador?"**.
+4. Preencha o campo **E-mail do Catarse** com o seu e-mail vinculado à plataforma.
+5. Insira o **Código de Ativação** que você recebeu.
+
+Pronto! Os campos mostrarão o status de "ATIVADO" e todas as funções premium já estarão prontas para uso no seu projeto.
+
+<img width="450" height="550" alt="Captura de tela de 2026-03-01 17-29-03" src="https://github.com/user-attachments/assets/3e7089c3-b48d-4f55-af64-9386eb7db74e" />
+
+
+---
+
 ## 📊 Metas e Estatísticas Avançadas (por Projeto)
 
 A Versão do Apoiador traz ferramentas essenciais para quem deseja acompanhar o próprio progresso de perto, criar disciplina e manter a motivação durante o processo de escrita. Clique neste ícone para usar:
