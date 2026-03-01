@@ -19,14 +19,14 @@ O Tac Writer está disponível em diferentes formatos de pacotes para atender su
 | **📦 .pkg.tar.zst** | Arch Linux e derivadas | ✅ Todas as funções funcionando | [AUR](https://aur.archlinux.org/packages/tac-writer) |
 | **📦 .deb** | Debian, Ubuntu e derivadas | ✅ Todas as funções funcionando | [Download Última Versão](https://github.com/narayanls/tac-writer/releases) |
 | **📦 .rpm** | Fedora, RedHat e derivadas | ✅ Todas as funções funcionando | [Download Última Versão](https://github.com/narayanls/tac-writer/releases) |
-| **📦 install.sh** | Qualquer distro | ✅ Todas as funções funcionando | [Download Última Versão](https://github.com/narayanls/tac-writer/releases) |
+| **📦 .exe** | Windows 10 e 11 | ✅ Todas as funções funcionando | [Download Última Versão](https://github.com/narayanls/tac-writer/releases) |
 
 ### 🔍 Escolha Seu Pacote:
 
 - **Usuários Arch Linux**: Use o [AUR](https://aur.archlinux.org/packages/tac-writer) com `yay -S tac-writer` ou `paru -S tac-writer`
 - **Usuários Debian/Ubuntu e derivadas**: Baixe o arquivo `.deb` e instale com `sudo dpkg -i nome-do-pacote.deb` ou dê duplo clique no arquivo e instale pelo gerenciador de pacotes da sua distribuição (Tac Writer será adicionado ao seu menu/inicializador, você pode abrir de lá)
 - **Usuários Fedora, RedHat e derivadas**: Baixe o arquivo `.rpm`, abra o terminal na pasta e instale com `sudo dnf install nome-do-pacote.rpm` (Tac Writer será adicionado ao seu menu/inicializador, você pode abrir de lá)
-- **Usuários que prefiram que o programa identifique a versão correta e faça a instalação, resolvendo possíveis problemas de dependência**: Baixe o arquivo `install.sh`, permita a execução como software, depois execute` (Tac Writer será adicionado ao seu menu/inicializador, você pode abrir de lá)
+
 
 > **✅ Nota:** Todos os formatos possuem todas as funções completamente funcionais, incluindo correção ortográfica.
 
