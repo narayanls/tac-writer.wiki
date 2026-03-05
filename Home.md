@@ -55,6 +55,7 @@ O Tac Writer está disponível em diferentes formatos de pacotes para atender su
 
 
 **Developed by:** Narayan Silva, Tales Mendonça, Jibreel al-Yahya
+
 **Technique by:** Narayan Silva
 
 *© 2025 Tac Writer - Making Academic Writing Accessible*
