@@ -2,9 +2,9 @@
 
 O Tac Writer é desenvolvido com muita dedicação, e a sua colaboração é fundamental para manter o projeto vivo e em constante evolução! 
 
-Ao fazer um apoio único a partir de **R$ 20,00** em nossa campanha no Catarse, você não apenas ajuda a sustentar o desenvolvimento do aplicativo, mas também desbloqueia a **Versão do Apoiador**, ganhando acesso a todos os recursos adicionais listados abaixo.
+Ao fazer um apoio único a partir de **R$ 20,00** em nossa campanha no Infinitepay, você não apenas ajuda a sustentar o desenvolvimento do aplicativo, mas também desbloqueia a **Versão do Apoiador**, ganhando acesso a todos os recursos adicionais listados abaixo.
 
-**[👉 Clique aqui para apoiar o Tac Writer no Catarse](https://www.catarse.me/apoiador_do_tac_writer_3988?ref=user_contributed)**
+**[👉 Clique aqui para apoiar o Tac Writer no Infinitepay](https://loja.infinitepay.io/narayan-lima/rts5410-tac-writer---versao-de-apoiador)**
 
 Abra por aqui:
 <div align="left">
