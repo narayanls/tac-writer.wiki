@@ -96,7 +96,7 @@ Após preencher suas respostas, basta clicar no botão **Gerar Mapa Mental**. O 
 
 **Exemplo de mapa mental criado:**
 
-<img width="1520" height="709" alt="exemplo de mapa mental gerado" src="https://github.com/user-attachments/assets/02d00e3b-6416-40bb-94d3-8bd6a30459cf" />
+<img width="1020" height="609" alt="exemplo de mapa mental gerado" src="https://github.com/user-attachments/assets/02d00e3b-6416-40bb-94d3-8bd6a30459cf" />
 
 
 ***
