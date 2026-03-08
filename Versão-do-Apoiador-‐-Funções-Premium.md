@@ -131,3 +131,37 @@ Organize dados complexos, cronogramas ou comparações de forma rápida com o ge
 
 <img width="650" height="450" alt="criação de tabelas" src="https://github.com/user-attachments/assets/159b3fd0-e0cd-4c5d-8f3a-2fe3507d1831" />
 
+-------------------------------------------
+
+## 🗺️ Criação de Mapas de Dados
+
+Expanda as possibilidades visuais da sua pesquisa, artigo ou história com a geração de mapas geográficos nativos. Com esta função, você pode ilustrar informações territoriais a partir de dados preenchidos dentro do próprio aplicativo, sem precisar recorrer a softwares complexos de cartografia. Para usá-lo basta clicar no ícone correspondente:
+<div align="left">
+<img width="308" height="177" alt="botão-criação-mapas" src="https://github.com/user-attachments/assets/43520910-5e31-4e62-9729-3bfd2c9810bf" />
+</div>
+
+### Configurações e Elementos Cartográficos
+
+A janela de criação oferece um painel completo para você personalizar a aparência e o rigor técnico do seu mapa:
+
+* **Contextualização:** Defina facilmente a composição do Título preenchendo os campos de **Local**, **Tema** e **Ano**.
+* **Abrangência e Cores:** No campo **Nível geográfico**, a base de dados interna permite mapear dados focados no **Brasil (lidando com informações a nível de estados)** ou no **Mundo (considerando países)**. Escolha também a **Escala de cor** que melhor representa a intensidade dos seus dados.
+* **Rigor Visual:** Personalize a exibição ativando ou desativando interruptores de **Elementos Cartográficos**, como Rótulos das regiões, Rosa dos ventos (Norte), Barra de escala, Meridianos e paralelos, e a Legenda (colorbar). 
+
+<img width="755" height="588" alt="preenchimento-parte-1" src="https://github.com/user-attachments/assets/6a6e0c15-6ea8-45f8-aa83-e4780e9164d8" />
+
+
+### Inserção de Dados e Pré-visualização
+
+Dar vida ao seu mapa é um processo prático e visual:
+
+* **Tabela de Dados:** Na parte inferior da janela, insira suas informações indicando a **Região / Código** (usando o nome do estado/país ou sua sigla, ex: São Paulo ou SP) e o **Valor** correspondente. Clique em **+ Adicionar linha** para colocar quantas regiões forem necessárias.
+* **Acompanhamento Visual:** A qualquer momento, clique no botão **Atualizar pré-visualização** para visualizar o mapa sendo renderizado instantaneamente no painel lateral direito.
+* **Finalização:** Preencha a **Fonte dos dados** para dar credibilidade à sua pesquisa e, quando estiver satisfeito com o resultado da pré-visualização, clique em **Gerar e Salvar** para incorporar o mapa pronto diretamente no seu texto.
+
+<img width="755" height="588" alt="preenchimento-parte-2" src="https://github.com/user-attachments/assets/d61b6f18-4a16-4ab3-bf04-2be7987cd22c" />
+
+Exemplo de Pré-Visualização:
+
+<img width="904" height="680" alt="pre-visu-mapa" src="https://github.com/user-attachments/assets/549f286b-3be2-47a1-9092-ded0cac996e9" />
+
