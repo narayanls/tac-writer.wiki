@@ -123,7 +123,40 @@ _**O Catálogo é individual para cada projeto, isto significa que você pode te
 ```
 A tecnologia transformou a maneira como interagimos com o mundo (SILVA, 2024, p. 15).
 ```
+---
+## 📖 Dicionário de Sinônimos e Antônimos
 
+Manter o foco é um dos maiores desafios de qualquer escritor. Sair do aplicativo para pesquisar uma palavra no navegador pode ser o suficiente para perder o raciocínio ou se distrair com outras abas. Para resolver isso, o Tac Writer inclui um Dicionário de Sinônimos e Antônimos nativo e offline.
+
+Esta ferramenta é ideal para ajudar você a enriquecer seu vocabulário, evitar repetições em excesso no texto e encontrar a palavra perfeita sem precisar sair da sua tela de escrita. Para acessar a ferramenta, basta clicar no botão correspondente:
+<div align= "left">
+<img width="297" height="95" alt="dicio" src="https://github.com/user-attachments/assets/6bec094e-cd59-41eb-9ae5-83bc721b3388" />
+</div>
+
+### Como realizar uma busca
+
+* Na janela que se abre, você encontrará uma barra de pesquisa. Digite a palavra que deseja consultar ou substituir (ex: *portanto*, *analisar*, *fundamental*).
+
+<img width="510" height="470" alt="busca-dicio" src="https://github.com/user-attachments/assets/eec23d94-a8b3-4d17-814b-6b2bc753b874" />
+
+
+### Resultados e Categorias
+
+O dicionário foi pensado estrategicamente para quem escreve, contando com **mais de 300 entradas** focadas na estruturação de textos. 
+
+Ao buscar um termo, o aplicativo exibe a categoria gramatical/textual da palavra e fornece botões claros separando os **Sinônimos** e os **Antônimos**.
+
+<img width="431" height="616" alt="dicio-resultado" src="https://github.com/user-attachments/assets/5e06e7a2-bbf3-46ff-9587-e9b448fc43e8" />
+
+
+As palavras da nossa base de dados estão organizadas em dezenas de categorias úteis para a redação, incluindo:
+
+* **Conectivos:** Adição, Causa/Consequência, Conclusão, Condição, Conformidade, Contraste, Ênfase, Exemplificação, Explicação, Finalidade, Ordenação, Proporção e Tempo.
+* **Verbos:** Análise, Argumentação, Citação e Metodologia.
+* **Adjetivos:** Avaliação, Estruturais, Quantidade e Relevância.
+* **Substantivos:** Textuais e Metodologia.
+* **Advérbios:** Modalização.
+---
 
 ## 🔍 Busca por Palavras
 
