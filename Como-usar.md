@@ -155,7 +155,7 @@ Tenha controle total sobre o seu espaço de trabalho. No **Tac Writer**, as caix
 3. **Solte** para fixar o card no novo local.
 
 <div align="left">
-<img width="802" height="457" alt="Captura de tela de 2026-02-02 09-02-02" src="https://github.com/user-attachments/assets/97cbf518-25bf-4163-8acd-b15bbf7d85c1" />
+<img width="602" height="257" alt="Captura de tela de 2026-02-02 09-02-02" src="https://github.com/user-attachments/assets/97cbf518-25bf-4163-8acd-b15bbf7d85c1" />
 
 </div>
 
@@ -171,7 +171,7 @@ Adapte o ambiente de escrita ao seu estilo. O **Tac Writer** permite personaliza
 
 2. **Modo Foco:** Para uma imersão completa, pressione a tecla de atalho **F11** e ative o modo **Tela Cheia**.
 <div align="left">
-<img width="890" height="500" alt="exemplo-fullscreen" src="https://github.com/user-attachments/assets/75cbbfd2-43ea-46d5-8963-1b824f91c562" />
+<img width="690" height="200" alt="exemplo-fullscreen" src="https://github.com/user-attachments/assets/75cbbfd2-43ea-46d5-8963-1b824f91c562" />
 
 </div>
 
