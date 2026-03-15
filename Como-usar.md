@@ -109,10 +109,6 @@ Aqui estão links recomendados para aprender os principais comandos e sintaxe La
 
 ---
 
-Com certeza! Segue o texto formatado para a Wiki, mantendo exatamente o mesmo estilo visual, emojis e estrutura lógica da seção do Ensaio LaTeX, mas adaptado para as funcionalidades que acabamos de implementar.
-
----
-
 ## 💻 Ensaio T.I.
 
 **Use para:** Escrever documentação técnica ou trabalhos acadêmicos que exigem a inserção de trechos de código-fonte.
@@ -143,6 +139,8 @@ O Ensaio T.I. possui as opções de exportação mais versáteis do aplicativo. 
 > **📌 Nota Importante:**  
 > O Tac Writer é um assistente de escrita, **não uma IDE**. Ele **não executa nem compila** o código inserido nos blocos. O objetivo é a formatação e estruturação do texto explicativo ao redor do código. Para testar se seus scripts funcionam, recomenda-se usar ferramenta dedicada como:
 > - **VS Code/Code-OSS** - Para desenvolvimento geral.
+
+---
 
 ## ✊ Arrastar e Mover
 
