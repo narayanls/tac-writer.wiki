@@ -66,7 +66,7 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 <td bgcolor="#E3F2FD"><strong>🎯 Introdução</strong></td>
 </tr>
 <tr>
-<td>Lacan prossegue discorrendo sobre os dois narcisismos, estabelecendo que há um narcisismo que se relaciona com a imagem corporal e que dá unidade ao sujeito, forma seu Umwelt [ambiente] (1953, p. 131).</td>
+<td>Lacan prossegue discorrendo sobre os dois narcisismos, estabelecendo uma diferença entre eles.
 </tr>
 </table>
 
@@ -75,7 +75,7 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 <td bgcolor="#E8F5E9"><strong>💡 Argumento</strong></td>
 </tr>
 <tr>
-<td>É a organização imaginária da imagem que se produz do espelho côncavo, sua inserção no mundo simultaneamente com os objetos reais. Freud já havia chamado isso de Ideal-Ich (ideal do Eu). E haveria, então, um outro narcisismo para além da reflexão, que trata da relação com o outro.</td>
+<td>Há um narcisismo que se relaciona com a imagem corporal e que dá unidade ao sujeito, forma seu Umwelt [ambiente] (LACAN, 2009, p. 131). É a organização imaginária da imagem que se produz do espelho côncavo, sua inserção no mundo simultaneamente com os objetos reais. Freud já havia chamado isso de Ideal-Ich (ideal do Eu). Já o segundo narcisismo estaria para além da reflexão, trata da relação com o outro.</td>
 </tr>
 </table>
 
@@ -84,7 +84,7 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 <td bgcolor="#E8F5E9"><strong>💡 Argumento</strong></td>
 </tr>
 <tr>
-<td>Para falar dessa relação com o outro no segundo narcisismo, retoma-se outro termo de Freud, Ich-Ideal (Eu ideal), que é posicionado como aquilo que "permite ao homem situar exatamente o que em seu ser tem a relação imaginária libidinal fundamental com o mundo em geral, ou seja, permite-lhe 'ver' em seu lugar, estruturar, baseado nesse lugar, em seu mundo, o que é propriamente seu ser" (1953, p. 132). Ele também acrescenta que o sujeito vê seu ser nessa reflexão na relação com o outro, em relação ao Ich-Ideal.</td>
+<td>Para falar dessa relação com o outro no segundo narcisismo, retoma-se outro termo de Freud, Ich-Ideal (Eu ideal), que é posicionado como aquilo que "permite ao homem situar exatamente o que em seu ser tem a relação imaginária libidinal fundamental com o mundo em geral, ou seja, permite-lhe 'ver' em seu lugar (...) o que é propriamente seu ser" (LACAN, 2009, p. 132).. Ele também acrescenta que o sujeito vê seu ser nessa reflexão na relação com o outro, em relação ao Ich-Ideal.</td>
 </tr>
 </table>
 
@@ -95,7 +95,7 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 <td bgcolor="#FFF3E0"><strong>🔗 Retomada Argumentativa</strong></td>
 </tr>
 <tr>
-<td>O segundo espelho, então, marca outro tipo de oposição, aquela já anunciada por Freud: o Ich-Ideal como a forma oposta ao Ideal-Ich (1953, p. 154).</td>
+<td>O segundo espelho marca outro tipo de oposição, aquela já anunciada por Freud: o Ich-Ideal como a forma oposta ao Ideal-Ich (LACAN, 2009, p. 154).</td>
 </tr>
 </table>
 
@@ -104,7 +104,7 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 <td bgcolor="#E8F5E9"><strong>💡 Argumento</strong></td>
 </tr>
 <tr>
-<td>O Ideal do Eu articula, como vimos, o Imaginário e o Real, enquanto o Eu Ideal, Lacan localiza na relação com o outro, naquilo em que seu "ser" é formado para o mundo a partir deste outro. Ele diz que "é a relação simbólica que define a posição do sujeito como vidente [aquele que vê]. É a palavra, a função simbólica que pode(...) definir o maior ou menor grau de perfeição, de completude, de aproximação do imaginário" (Lacan, 1953, p.160).</td>
+<td>O Ideal do Eu articula, como vimos, o Imaginário e o Real, enquanto o Eu Ideal, Lacan localiza na relação com o outro, naquilo em que seu "ser" é formado para o mundo a partir deste outro. Ele diz que "é a relação simbólica que define a posição do sujeito como vidente [aquele que vê]. É a palavra, a função simbólica que pode(...) definir o maior ou menor grau de perfeição, de completude, de aproximação do imaginário" (LACAN, 2009, p. 160).</td>
 </tr>
 </table>
 
@@ -113,7 +113,7 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 <td bgcolor="#F3E5F5"><strong>✅ Conclusão</strong></td>
 </tr>
 <tr>
-<td>Deste modo, Lacan utiliza o segundo espelho para mostrar a relação entre Simbólico e Imaginário na constituição do sujeito.</td>
+<td>Deste modo, Lacan utiliza o primeiro espelho para retratar a relação entre Imaginário e Real, enquanto o segundo espelho serve para mostrar a relação entre Simbólico e Imaginário na constituição do sujeito.</td>
 </tr>
 </table>
 
