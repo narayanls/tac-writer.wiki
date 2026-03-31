@@ -8,6 +8,8 @@
 
 </div>
 
+### 🎥 Quer assistir a vídeos tutoriais? Se inscreva no nosso canal do Youtube:
+[@TacWriter](https://www.youtube.com/@TacWriter)
 ---
 
 ## Versões Disponíveis
@@ -41,7 +43,6 @@ O Tac Writer está disponível em diferentes formatos de pacotes para atender su
 | **Quer exemplos?** | Confira [💡 Organizando Parágrafos Estruturados](https://github.com/narayanls/tac-writer/wiki/Exemplos-Pr%C3%A1ticos) para exemplos reais |
 | **Conheça as funções adicionais** | Confira [🛠️ Funções Adicionais](https://github.com/narayanls/tac-writer/wiki/Fun%C3%A7%C3%B5es-Adicionais) para aproveitar todos os recursos |
 | **Conheça a versão de Apoiador** | Confira [💖 Funções Premium](https://github.com/narayanls/tac-writer/wiki/Vers%C3%A3o-do-Apoiador-%E2%80%90-Fun%C3%A7%C3%B5es-Premium) para aproveitar todos os recursos |
-
 
 ---
 
