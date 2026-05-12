@@ -58,7 +58,8 @@ Este componente é essencial quando você não possui uma Conclusão ainda, mas 
 ### ✅ Conclusão
 **Use para:** Finalizar uma ideia
 
-Use palavras-chave para indicar que você está concluindo a discussão (ex: "portanto", "assim", "em conclusão").
+**Use palavras-chave** para indicar que você está concluindo a discussão (ex: "portanto", "assim", "em conclusão").
+
 ---
 
 ## 📤 Exportação
