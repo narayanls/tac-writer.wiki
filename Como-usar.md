@@ -155,7 +155,7 @@ Tenha controle total sobre o seu espaço de trabalho. No **Tac Writer**, as caix
 3. **Solte** para fixar o card no novo local.
 
 <div align="left">
-<img width="602" height="257" alt="Captura de tela de 2026-02-02 09-02-02" src="https://github.com/user-attachments/assets/97cbf518-25bf-4163-8acd-b15bbf7d85c1" />
+<img width="702" height="457" alt="Captura de tela de 2026-02-02 09-02-02" src="https://github.com/user-attachments/assets/97cbf518-25bf-4163-8acd-b15bbf7d85c1" />
 
 </div>
 
