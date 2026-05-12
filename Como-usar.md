@@ -62,7 +62,7 @@ Use palavras-chave para indicar que você está concluindo a discussão (ex: "po
 ---
 
 ## 📤 Exportação
-No Tac Writer cada modelo de projeto possui formatos de exportações diferentes. Por exemplo, no modelo **Ensaio Tex**, é possível exportar no formato `.tex`.
+No Tac Writer cada modelo de projeto possui formatos de exportações diferentes. Por exemplo, no modelo **Ensaio LaTex**, é possível exportar no formato `.tex`.
 
 As exportações em `.odt` e `.pdf` usam normas gerais da **ABNT**.
 
@@ -159,6 +159,41 @@ Tenha controle total sobre o seu espaço de trabalho. No **Tac Writer**, as caix
 
 </div>
 
+---
+
+## ➕ Criar Novo Parágrafo Entre Parágrafos Existentes
+A partir da versão 1.4.4 do Tac Writer, é possível adicionar uma nova caixa de diálogo (de qualquer tipo) entre caixas existentes. Isso é importante pois permite que o usuário retome o início ou meio de um projeto e adicione novas ideias, sem precisar arrastar uma caixa de diálogo do final para o começo.
+
+**Como funciona:**
+
+Clique no botão de inserção localizado na barra inferior da caixa de diálogo após a qual deseja adicionar o novo parágrafo;
+
+<div align="left">
+<img width="381" height="202" alt="Captura de tela de 2026-05-12 10-10-01" src="https://github.com/user-attachments/assets/cb7a44a0-a357-4f12-848b-0e925157a580" />
+</div>
+
+Escolha o tipo de caixa de diálogo que deseja inserir;
+
+Pronto! A nova caixa será criada logo abaixo da atual.
+
+---
+
+## 🔄 Transformar Uma Caixa de Diálogo em Outra
+A partir da versão 1.4.4 do Tac Writer, é possível transformar uma caixa de diálogo em outra. Por exemplo, suponhamos que você tenha escrito um argumento logo após uma citação e depois, ao rever o texto, prefira que este argumento seja o início de um novo parágrafo. Basta clicar no botão indicado e alterar para Introdução ou Retomada de argumento.
+
+**Como funciona:**
+
+Clique no botão que indica o tipo atual da caixa de diálogo (ex.: "Argumento");
+
+<div align="left">
+<img width="381" height="202" alt="Captura de tela de 2026-05-12 10-09-46" src="https://github.com/user-attachments/assets/aa16e200-8f7d-4f59-ace0-92cfa62b8308" />
+</div>
+
+Selecione o novo tipo desejado no menu que será exibido;
+
+Pronto! O conteúdo será mantido, apenas o tipo da caixa será alterado, com a formatação específica.
+
+---
 
 ## 🖥️ Ajustes de Interface
 
