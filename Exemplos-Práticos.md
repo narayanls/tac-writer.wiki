@@ -8,7 +8,7 @@
 
 Cada exemplo abaixo demonstra os componentes TAC em cenários reais. Você encontrará:
 
-- **Parágrafos Simples** (Baixa Complexidade) - Parágrafo único com Introdução → Argumento → Citação → Conclusão
+- **Parágrafos Simples** (Baixa Complexidade) - Parágrafo único com Introdução → Argumento → Citação (pode conter ou não) → Conclusão
 - **Parágrafos Complexos** (Maior Complexidade) - Múltiplos parágrafos interconectados usando Retomada Argumentativa
 
 Todos os exemplos seguem o mesmo padrão visual com componentes codificados por cores para facilitar o acompanhamento.
@@ -139,7 +139,7 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 <td bgcolor="#E8F5E9"><strong>💡 Argumento</strong></td>
 </tr>
 <tr>
-<td>Essa inovação estrutural representa uma vantagem evolutiva importante, permitindo que os vertebrados desenvolvam sistemas circulatório e nervoso sofisticados. A coluna vertebral, através de sua função protetora, permite a evolução de cérebros cada vez mais complexos e órgãos sensoriais aprimorados. Exemplos de classes vertebradas incluem peixes, anfíbios, répteis, aves e mamíferos, cada um representando estágios evolutivos sucessivos que construíram sobre essa estrutura espinhal fundamental.</td>
+<td>Essa inovação estrutural representa uma vantagem evolutiva importante, permitindo que os vertebrados desenvolvam sistemas circulatório e nervoso sofisticados. Exemplos de classes vertebradas incluem peixes, anfíbios, répteis, aves e mamíferos, cada um representando estágios evolutivos sucessivos que construíram sobre essa estrutura espinhal fundamental.</td>
 </tr>
 </table>
 
