@@ -137,7 +137,7 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 <td bgcolor="#FFF9C4"><strong>📖 Citação</strong></td>
 </tr>
 <tr>
-<td>"Os vertebrados são animais que possuem uma coluna vertebral que protege e sustenta a medula espinhal. Essa adaptação essencial permite maior suporte corporal, mobilidade aprimorada e desenvolvimento de sistemas nervosos mais complexos em comparação aos invertebrados. A coluna vertebral é composta por vértebras individuais empilhadas, separadas por discos intervertebrais que fornecem flexibilidade e amortecimento de choques durante o movimento." (Silva & Johnson, 2022, p. 156)</td>
+<td>"Os vertebrados são animais que possuem uma coluna vertebral que protege e sustenta a medula espinhal (...) A coluna vertebral é composta por vértebras individuais empilhadas, separadas por discos intervertebrais que fornecem flexibilidade e amortecimento de choques durante o movimento." (Silva & Johnson, 2022, p. 156)</td>
 </tr>
 </table>
 
