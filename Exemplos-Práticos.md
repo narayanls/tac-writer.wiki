@@ -24,25 +24,18 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 <td bgcolor="#E3F2FD"><strong>🎯 Introdução</strong></td>
 </tr>
 <tr>
-<td>A decisão estratégica de adotar uma licença de software livre foi o alicerce fundamental que garantiu a sobrevivência, a segurança jurídica e a expansão exponencial do kernel Linux ao longo das últimas décadas..</td>
+<td>A decisão estratégica de adotar uma licença de software livre foi o alicerce fundamental que garantiu a sobrevivência, a segurança jurídica e a expansão exponencial do kernel Linux ao longo das últimas décadas.</td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td bgcolor="#FFF9C4"><strong>📖 Citação</strong></td>
-</tr>
-<tr>
-<td>Tornar o Linux GPL foi definitivamente a melhor coisa que eu já fiz. Isso tornou o código melhor, pois me permitiu usar o código de outras pessoas, e também incentivou a comunidade, pois fez com que outros desenvolvedores sentissem que poderiam contribuir efetivamente para o projeto sem o receio de serem exploradas comercialmente ou de verem seu trabalho fechado por terceiros. (Torvalds, 1997)</td>
-</tr>
-</table>
-
 <table>
 <tr>
 <td bgcolor="#E8F5E9"><strong>💡 Argumento</strong></td>
 </tr>
 <tr>
-<td>Ao estabelecer essas regras de jogo através da General Public License, criou-se um ambiente de confiança mútua inédito na indústria. Desenvolvedores independentes e grandes corporações perceberam que seu esforço intelectual não seria apropriado por um único ente, mas sim reintegrado ao bem comum. Isso transformou concorrentes em colaboradores, permitindo que o sistema evoluísse numa velocidade impossível para modelos proprietários.</td>
+<td>Ao estabelecer regras claras de compartilhamento através da General Public License, criou-se um ambiente de confiança mútua inédito na indústria. Desenvolvedores independentes e grandes corporações perceberam que seu esforço intelectual não seria apropriado por um único ente, mas sim reintegrado ao bem comum. Isso transformou concorrentes em colaboradores, permitindo que o sistema evoluísse numa velocidade impossível para modelos proprietários.</td>
 </tr>
 </table>
 
