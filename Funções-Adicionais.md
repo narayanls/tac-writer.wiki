@@ -292,7 +292,7 @@ Você pode conectar o **Tac Writer** à sua conta do Dropbox para salvar seu pro
 ### 📋 Dicas Importantes
 
 - Atente-se à cobrança com modelos pagos: alguns provedores podem cobrar se modelos gratuitos não forem selecionados.
-- **Modelos pagos de boa qualidade e baixo custo no Openrouter:** qwen/qwen3-235b-a22b-2507, allenai/olmo-3-7b-instruct, deepseek/deepseek-v3.2-exp, anthropic/claude-3-haiku.
+- **Modelos pagos de boa qualidade e baixo custo no Openrouter:** qwen/qwen3-235b-a22b-2507, deepseek/deepseek-v3.2-exp, anthropic/claude-haiku-4.5.
 - Ao gerar o resultado do Assistente de IA, copie e cole o texto num editor de texto e salve com a extensão md (basta digitar .md ao final do nome do arquivo), isso tornará o arquivo com visual mais organizado e com pontos de destaque.
 - Imagens e figuras: sempre utilize fontes confiáveis e cite-as no campo de legenda.
 
