@@ -230,7 +230,7 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 | Cenário | Padrão | Exemplo |
 |---------|--------|---------|
 | **Conceito único** | Parágrafo Simples | Definição de vertebrados |
-| **Definição + Evidência de Apoio** | Simples + Citação | BigCommunity + citação tecnológica |
+| **Definição + Evidência de Apoio** | Simples + Citação | GPL + citação tecnológica |
 | **Teoria complexa** | Parágrafos Interconectados | Psicanálise + EI - usa Retomada Argumentativa  |
 
 
