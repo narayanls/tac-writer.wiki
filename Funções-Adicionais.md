@@ -184,87 +184,92 @@ Resultado: Encontrado em Introdução → Clique ↓ → Encontrado em Argumento
 
 ---
 
-## 👤 Assistente de IA para Revisão Textual
+👤 Assistente de IA para Revisão Textual
 
-**Potencialize a qualidade do seu texto com revisão automática de ortografia, gramática e semântica — tudo direto no Tac Writer!**
+Encontre erros de ortografia, gramática e semântica no seu texto, direto no Tac Writer!
 
-### 💡 O que faz?
+💡 O que faz?
 
-O **Assistente de IA** foi projetado para revisar, corrigir e sugerir melhorias no seu texto, analisando desde pequenos erros até sugestões de clareza e coesão. Este recurso utiliza inteligência artificial avançada para elevar a qualidade do seu projeto de escrita.
+O Assistente de IA lê o PDF do seu texto e gera um relatório com os problemas encontrados: erros de ortografia e gramática, palavras que não combinam com o contexto e repetições excessivas.
 
----
+Ele aponta os erros, mas não reescreve o seu texto. As correções ficam por sua conta, em respeito à Portaria nº 2.664/2026 do CNPq. A mesma portaria exige declarar o uso de IA no trabalho, então anote a ferramenta e o modelo utilizados.
 
-### ⚙️ Como Configurar a API?
+⚙️ Como Configurar?
 
-Antes de usar o Assistente de IA, configure a API nas Preferências do Tac Writer.
+Você precisa de uma chave de API, criada no site do provedor. Escolha um deles:
+| Provedor | Custo | Indicado para |
+|---|---|---|
+| **Gemini (Google)** | Tem modelos gratuitos, com limite de uso | Começar sem pagar |
+| **OpenRouter** | Tem modelos gratuitos e pagos | Ter mais opções de modelos |
+| **Maritaca AI** | Pago | Modelos treinados para o português do Brasil |
 
-- Acesse: *Preferências → Integrações de IA*
-<img width="227" height="324" alt="tac-1" src="https://github.com/user-attachments/assets/d40a97ef-350e-40e3-979c-255aa4fd4163" />
+> ⚠️ **Privacidade:** o texto do PDF é enviado ao provedor escolhido. Nos modelos gratuitos, ele pode ser usado para melhorar os produtos da empresa. Evite enviar dados pessoais ou sigilosos.
 
-- Escolha entre as opções disponíveis:
-  - **Gemini (Google AI Studio)**
-  - **OpenRouter**
+#### 1. Crie a sua chave
 
 ##
-[**Google AI Studio**](https://aistudio.google.com/)
+[**Google AI Studio (Gemini)**](https://aistudio.google.com/)
 1. Faça login ou cadastre-se.
-2. Gere sua chave de API.  
-<img width="207" height="152" alt="gemini-1" src="https://github.com/user-attachments/assets/6233c5a0-9021-4516-acb0-08c264c2f0ee" />
-<img width="400" height="74" alt="gemini-2" src="https://github.com/user-attachments/assets/6515052d-659f-4f9a-86df-8e9b4b17de70" />
-
-
+2. Gere sua chave de API.
 3. Nomeie, crie um nome de projeto e copie a chave.
-<img width="313" height="176" alt="gemini-3" src="https://github.com/user-attachments/assets/145aafbe-103f-4777-889e-fd0d944fb1ed" />
-<img width="295" height="132" alt="gemini-4" src="https://github.com/user-attachments/assets/6f68c769-3b05-4780-bb31-7086d9a1b082" />
-
-
-4. Escolha e copie o modelo. Remova o início "models/" deixando apenas o nome do modelo em si (somente no Gemini).  
-<img width="433" height="140" alt="gemini-5" src="https://github.com/user-attachments/assets/d80fc9f7-dd81-4c72-9fca-479ad5cf9c8a" />
+Para usar de graça, crie a chave em um projeto **sem faturamento ativado**. O site mostra preços ao lado dos modelos, mas vários deles são gratuitos dentro do limite de uso.
 
 ##
 [**OpenRouter**](https://openrouter.ai/)
 1. Faça login ou cadastre-se.
 2. No seu perfil, acesse "Keys" para criar uma chave de API.
-<img width="193" height="416" alt="openrouter-1" src="https://github.com/user-attachments/assets/b5acfc76-aa0e-4e14-acd9-b9c1bc7f012b" />
-<img width="424" height="92" alt="openrouter-2" src="https://github.com/user-attachments/assets/6970e451-9121-49e1-b3bb-4a8761d73e06" />
-
-3. Nomeie e clique em "Create".  
-<img width="319" height="310" alt="openrouter-3" src="https://github.com/user-attachments/assets/916dbc92-125b-4392-9535-8540eda19302" />
-
-4. Copie o código.  
-<img width="311" height="198" alt="openrouter-4" src="https://github.com/user-attachments/assets/76506e2e-9364-45d7-ae19-079e3dcb22bc" />
-
-
-5. No menu superior, acesse "Models".  
-<img width="349" height="100" alt="openrouter-5" src="https://github.com/user-attachments/assets/4a5823c0-46e7-4ff1-9b7e-36e380effb1a" />
-
-
-6. Procure por modelos "free" se quiser evitar cobranças. Copie o nome do modelo.  
-<img width="412" height="160" alt="Captura de tela de 2025-11-24 12-54-27" src="https://github.com/user-attachments/assets/c6c3dce3-7b93-46b0-b356-bdcbac1f288b" />
-
+3. Nomeie e clique em "Create".
+4. Copie o código, que começa com `sk-or-`.
 
 ##
-### Copie e cole o modelo e a chave de API nos seus respectivos campos e salve as configurações.
-<img width="550" height="450" alt="ai-config" src="https://github.com/user-attachments/assets/80baaede-a57d-4a84-9b03-77907dbb90e6" />
+[**Maritaca AI**](https://plataforma.maritaca.ai/)
+1. Faça login ou cadastre-se.
+2. Crie uma chave de API e copie o código.
+3. Verifique se a sua conta tem créditos.
 
+##
+#### 2. Configure o Tac Writer
 
+1. Acesse *Preferências → Assistente de IA* e ative **Habilitar Assistente de IA**.  
+<img width="196" height="309" alt="satty-20261222-122631" src="https://github.com/user-attachments/assets/f88dace9-6a33-49a4-b7a9-b740edeec34c" />
 
+2. Escolha o **Provedor**.
+3. Cole a **Chave da API**. Cada provedor guarda a sua, então você pode configurar mais de um.
+4. Em **Modelo**, deixe **Automático (recomendado)** ou escolha outro na lista.
+5. Clique em **Salvar Configurações de IA**.
+<img width="504" height="405" alt="satty-20261222-122702" src="https://github.com/user-attachments/assets/13c52803-c6fd-4758-880b-e354fb80f698" />
 
----
+#### Qual modelo escolher?
+
+Não é preciso copiar o nome do modelo no site do provedor. O Tac Writer busca a lista e a mantém atualizada. Para atualizar na hora, clique no botão ao lado do menu.
+
+Com **Automático**, o app usa o modelo recomendado do momento e passa para a versão mais nova quando ela é lançada:
+
+- **Gemini:** o Flash-Lite mais recente, que é leve e costuma estar menos sobrecarregado.
+- **OpenRouter:** o `openrouter/free`, que sorteia um modelo gratuito. O tempo e a qualidade variam a cada revisão.
+- **Maritaca:** o modelo "nano" mais recente, a opção econômica.
+
+Se preferir outro, use a busca do menu. No OpenRouter, os gratuitos aparecem primeiro e terminam em `:free`.
 
 ### 🤖 Como Usar o Assistente?
 
-1. Após configurar a API, clique no ícone do Assistente de IA.  
-<img width="516" height="168" alt="ai-button" src="https://github.com/user-attachments/assets/28bf5599-a8a6-46fe-9f58-ee958d913fdd" />
+1. Clique no ícone do Assistente de IA ou use o atalho `Ctrl+Shift+I`.
+2. Escolha o arquivo PDF e clique em **Executar Análise**. Prefira enviar um capítulo por vez.
+3. Acompanhe o andamento. A janela mostra a etapa, o tempo decorrido e o modelo em uso. Para desistir, clique em **Cancelar**. Fechar a janela também cancela a revisão.
+4. Ao final, o relatório abre em uma nova janela.
 
+A revisão pode levar alguns minutos, principalmente com modelos gratuitos. Se o modelo demorar demais para começar o relatório, o app interrompe e, quando possível, tenta de novo sozinho.
 
+### 🆘 Se algo der errado
 
-2. Faça upload do seu arquivo PDF (observe o limite de caracteres da API escolhida).
-<img width="450" height="368" alt="add-pdf" src="https://github.com/user-attachments/assets/3efb9d0f-ba9d-4ce9-aab0-591c0dc77d85" />
-
-
-3. Aguarde a análise automática.  
-   - Se houver qualquer erro, uma mensagem informativa aparecerá.  
+| Mensagem | O que fazer |
+|---|---|
+| **Serviço sobrecarregado** | O app já tentou três vezes. Espere um pouco ou escolha outro modelo. |
+| **Limite de uso atingido** | Aguarde alguns minutos. Se continuar, a cota do dia pode ter acabado ou o modelo pode não estar no seu plano: tente amanhã ou escolha outro. |
+| **O modelo não está mais disponível** | Escolha **Automático** ou outro modelo da lista. |
+| **O OpenRouter recusou a chave** | Confira se a chave é mesmo do OpenRouter (começa com `sk-or-`). |
+| **Relatório incompleto** | O modelo atingiu o limite da resposta. Envie um trecho menor. |
+| **Não foi possível extrair texto do PDF** | O PDF provavelmente é uma imagem digitalizada. Exporte o texto novamente em PDF. |
 
 ---
 
